@@ -32,8 +32,11 @@
 
 * 作成は `gwq add -b <branch>`、一覧は `gwq list -g`（クロスリポ、`--json` でスクリプト連携）
 
+## D2
+
+- 図表を描画するツール
+- 説明内容が複雑な場合に利用する（目安：条件分岐を含まない3ステップ以内のフローで説明できるか）
+- `d2 --watch --browser openurl <input-d2-filepath>` : d2ファイルをブラウザで開く。ユーザに提示する場合に使う。
+- `d2 <input-d2-filepath> <output-svg-path>` : svg出力。github PRなど、d2を直接描画できない環境で表示したい場合に使う。
+
 @RTK.md
-
-## Skillの作成・更新
-
-- スキルを作成・更新するときは [`references/skill-authoring.md`](references/skill-authoring.md) を参照する
