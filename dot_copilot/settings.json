@@ -1,3 +1,4 @@
 {
-  "defaultMode": "autopilot"
+  "defaultMode": "autopilot",
+  "defaultPermissionMode": "allow-all"
 }
